@@ -1,0 +1,530 @@
+[
+  {
+    "count": 1,
+    "name": "Backdrop",
+    "category": [
+      "Copy Ability"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Ball",
+    "category": [
+      "Copy Ability","Upwards Block Breaker"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Beam",
+    "category": [
+      "Copy Ability","Upwards Block Breaker"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Burning",
+    "category": [
+      "Copy Ability","Fuse Lighter","Front Metal Breaker"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Crash",
+    "category": [
+      "Single-Use Copy Ability"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Cutter",
+    "category": [
+      "Copy Ability"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Fire",
+    "category": [
+      "Copy Ability", "Fuse Lighter"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Freeze",
+    "category": [
+      "Copy Ability","Upwards Block Breaker"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Hammer",
+    "category": [
+      "Copy Ability","Peg Pounder","Front Metal Breaker","Upwards Block Breaker"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Hi-Jump",
+    "category": [
+      "Copy Ability","Upwards Block Breaker"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Ice",
+    "category": [
+      "Copy Ability"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Laser",
+    "category": [
+      "Copy Ability", "Fuse Lighter"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Light",
+    "category": [
+      "Single-Use Copy Ability"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Mike",
+    "category": [
+      "Single-Use Copy Ability"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Needle",
+    "category": [
+      "Copy Ability","Upwards Block Breaker"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Parasol",
+    "category": [
+      "Copy Ability"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Sleep",
+    "category": [
+      "Single-Use Copy Ability"
+    ],
+    "trap": true
+  },
+  {
+    "count": 1,
+    "name": "Spark",
+    "category": [
+      "Copy Ability","Upwards Block Breaker"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Stone",
+    "category": [
+      "Copy Ability","Peg Pounder"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Sword",
+    "category": [
+      "Copy Ability","Upwards Block Breaker"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Throw",
+    "category": [
+      "Copy Ability"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Tornado",
+    "category": [
+      "Copy Ability"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "UFO",
+    "category": [
+      "Copy Ability"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Wheel",
+    "category": [
+      "Copy Ability","Front Metal Breaker"
+    ],
+    "progression": true
+  },
+  {
+    "count": "7",
+    "name": "Star Rod Piece",
+    "category": [
+      "Star Rod"
+    ],
+    "progression": true
+  },
+  {
+    "count": "3",
+    "name": "Vitality",
+    "category": [
+      "Vitality"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Bomb Rally (Vegetable Valley)",
+    "category": [
+      "Side Door",
+      "Bomb Rally",
+      "Vegetable Valley"
+    ],
+    "filler": true
+  },
+  {
+    "count": 1,
+    "name": "Bomb Rally (Ice Cream Island)",
+    "category": [
+      "Side Door",
+      "Bomb Rally",
+      "Ice Cream Island"
+    ],
+    "filler": true
+  },
+  {
+    "count": 1,
+    "name": "Bomb Rally (Grape Garden)",
+    "category": [
+      "Side Door",
+      "Bomb Rally",
+      "Grape Garden"
+    ],
+    "filler": true
+  },
+  {
+    "count": 1,
+    "name": "Bomb Rally (Yogurt Yard)",
+    "category": [
+      "Side Door",
+      "Bomb Rally",
+      "Yogurt Yard"
+    ],
+    "filler": true
+  },
+  {
+    "count": 1,
+    "name": "Bomb Rally (Orange Ocean)",
+    "category": [
+      "Side Door",
+      "Bomb Rally",
+      "Orange Ocean"
+    ],
+    "filler": true
+  },
+  {
+    "count": 1,
+    "name": "Bomb Rally (Rainbow Resort)",
+    "category": [
+      "Side Door",
+      "Bomb Rally",
+      "Rainbow Resort"
+    ],
+    "filler": true
+  },
+  {
+    "count": 1,
+    "name": "Museum (Vegetable Valley)",
+    "category": [
+      "Side Door",
+      "Museum",
+      "Vegetable Valley"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Museum (Ice Cream Island)",
+    "category": [
+      "Side Door",
+      "Museum",
+      "Ice Cream Island"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Museum (Butter Building)",
+    "category": [
+      "Side Door",
+      "Museum",
+      "Butter Building"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Museum (Grape Garden)",
+    "category": [
+      "Side Door",
+      "Museum",
+      "Grape Garden"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Museum (Yogurt Yard)",
+    "category": [
+      "Side Door",
+      "Museum",
+      "Yogurt Yard"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Museum (Orange Ocean)",
+    "category": [
+      "Side Door",
+      "Museum",
+      "Orange Ocean"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Warp Star Station (Vegetable Valley)",
+    "category": [
+      "Side Door",
+      "Warp Star Station",
+      "Vegetable Valley"
+    ],
+    "filler": true
+  },
+  {
+    "count": 1,
+    "name": "Warp Star Station (Ice Cream Island)",
+    "category": [
+      "Side Door",
+      "Warp Star Station",
+      "Ice Cream Island"
+    ],
+    "filler": true
+  },
+  {
+    "count": 1,
+    "name": "Warp Star Station (Butter Building)",
+    "category": [
+      "Side Door",
+      "Warp Star Station",
+      "Butter Building"
+    ],
+    "filler": true
+  },
+  {
+    "count": 1,
+    "name": "Warp Star Station (Grape Garden)",
+    "category": [
+      "Side Door",
+      "Warp Star Station",
+      "Grape Garden"
+    ],
+    "filler": true
+  },
+  {
+    "count": 1,
+    "name": "Warp Star Station (Yogurt Yard)",
+    "category": [
+      "Side Door",
+      "Warp Star Station",
+      "Yogurt Yard"
+    ],
+    "filler": true
+  },
+  {
+    "count": 1,
+    "name": "Warp Star Station (Orange Ocean)",
+    "category": [
+      "Side Door",
+      "Warp Star Station",
+      "Orange Ocean"
+    ],
+    "filler": true
+  },
+  {
+    "count": 1,
+    "name": "Warp Star Station (Rainbow Resort)",
+    "category": [
+      "Side Door",
+      "Warp Star Station",
+      "Rainbow Resort"
+    ],
+    "filler": true
+  },
+  {
+    "count": 1,
+    "name": "Air Grind (Ice Cream Island)",
+    "category": [
+      "Side Door",
+      "Air Grind",
+      "Ice Cream Island"
+    ],
+    "filler": true
+  },
+  {
+    "count": 1,
+    "name": "Air Grind (Butter Building)",
+    "category": [
+      "Side Door",
+      "Air Grind",
+      "Butter Building"
+    ],
+    "filler": true
+  },
+  {
+    "count": 1,
+    "name": "Air Grind (Yogurt Yard)",
+    "category": [
+      "Side Door",
+      "Air Grind",
+      "Yogurt Yard"
+    ],
+    "filler": true
+  },
+  {
+    "count": 1,
+    "name": "Air Grind (Orange Ocean)",
+    "category": [
+      "Side Door",
+      "Air Grind",
+      "Orange Ocean"
+    ],
+    "filler": true
+  },
+  {
+    "count": 1,
+    "name": "Quick Draw (Butter Building)",
+    "category": [
+      "Side Door",
+      "Quick Draw",
+      "Butter Building"
+    ],
+    "filler": true
+  },
+  {
+    "count": 1,
+    "name": "Quick Draw (Grape Garden)",
+    "category": [
+      "Side Door",
+      "Quick Draw",
+      "Grape Garden"
+    ],
+    "filler": true
+  },
+  {
+    "count": 1,
+    "name": "Quick Draw (Yogurt Yard)",
+    "category": [
+      "Side Door",
+      "Quick Draw",
+      "Yogurt Yard"
+    ],
+    "filler": true
+  },
+  {
+    "count": 1,
+    "name": "Quick Draw (Orange Ocean)",
+    "category": [
+      "Side Door",
+      "Quick Draw",
+      "Orange Ocean"
+    ],
+    "filler": true
+  },
+  {
+    "count": 1,
+    "name": "Arena (Ice Cream Island)",
+    "category": [
+      "Side Door",
+      "Arena",
+      "Ice Cream Island"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Arena (Butter Building)",
+    "category": [
+      "Side Door",
+      "Arena",
+      "Butter Building"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Arena (Grape Garden)",
+    "category": [
+      "Side Door",
+      "Arena",
+      "Grape Garden"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Arena (Yogurt Yard)",
+    "category": [
+      "Side Door",
+      "Arena",
+      "Yogurt Yard"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Arena (Orange Ocean)",
+    "category": [
+      "Side Door",
+      "Arena",
+      "Orange Ocean"
+    ],
+    "progression": true
+  }
+]

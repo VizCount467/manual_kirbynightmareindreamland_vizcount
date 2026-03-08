@@ -1,0 +1,43 @@
+{
+  "Vegetable Valley": {
+    "starting": true,
+    "connects_to": [
+      "Ice Cream Island"
+    ],
+    "requires": ""
+  },
+  "Ice Cream Island": {
+    "connects_to": [
+      "Butter Building"
+    ],
+    "requires": "|Star Rod Piece:1|"
+  },
+  "Butter Building": {
+    "connects_to": [
+      "Grape Garden"
+    ],
+    "requires": "|Star Rod Piece:2|"
+  },
+  "Grape Garden": {
+    "connects_to": [
+      "Yogurt Yard"
+    ],
+    "requires": "|Star Rod Piece:3|"
+  },
+  "Yogurt Yard": {
+    "connects_to": [
+      "Orange Ocean"
+    ],
+    "requires": "|Star Rod Piece:4|"
+  },
+  "Orange Ocean": {
+    "connects_to": [
+      "Rainbow Resort"
+    ],
+    "requires": "|Star Rod Piece:5|"
+  },
+  "Rainbow Resort": {
+    "connects_to": [],
+    "requires": "|Star Rod Piece:6|"
+  }
+}

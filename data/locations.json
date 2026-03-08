@@ -1,0 +1,547 @@
+[
+  {
+    "name": "Vegetable Valley 1 - Clear",
+    "region": "Vegetable Valley",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Vegetable Valley 2 - Clear",
+    "region": "Vegetable Valley",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Vegetable Valley 3 - Clear",
+    "region": "Vegetable Valley",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Vegetable Valley 4 - Clear",
+    "region": "Vegetable Valley",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Vegetable Valley - Boss (Whispy Woods)",
+    "region": "Vegetable Valley",
+    "category": [
+      "Boss Clear"
+    ],
+    "requires": "|Star Rod Piece:1|"
+  },
+  {
+    "name": "Ice Cream Island 1 - Clear",
+    "region": "Ice Cream Island",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Ice Cream Island 2 - Clear",
+    "region": "Ice Cream Island",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Ice Cream Island 3 - Clear",
+    "region": "Ice Cream Island",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Ice Cream Island 4 - Clear",
+    "region": "Ice Cream Island",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Ice Cream Island 5 - Clear",
+    "region": "Ice Cream Island",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Ice Cream Island - Arena",
+    "region": "Ice Cream Island",
+    "category": [
+      "Arena Clear"
+    ],
+    "requires": "|Arena (Ice Cream Island)|"
+  },
+  {
+    "name": "Ice Cream Island - Boss (Paint Roller)",
+    "region": "Ice Cream Island",
+    "category": [
+      "Boss Clear"
+    ],
+    "requires": "|Star Rod Piece:2|"
+  },
+  {
+    "name": "Butter Building 1 - Clear",
+    "region": "Butter Building",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Butter Building 1 - Big Switch",
+    "region": "Butter Building",
+    "category": [
+      "Big Switch"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Butter Building 2 - Clear",
+    "region": "Butter Building",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Butter Building 3 - Clear",
+    "region": "Butter Building",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Butter Building 4 - Clear",
+    "region": "Butter Building",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Butter Building 5 - Clear",
+    "region": "Butter Building",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Butter Building 6 - Clear",
+    "region": "Butter Building",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Butter Building 6 - Big Switch",
+    "region": "Butter Building",
+    "category": [
+      "Big Switch"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Butter Building - Arena",
+    "region": "Butter Building",
+    "category": [
+      "Arena Clear"
+    ],
+    "requires": "|Arena (Butter Building)|"
+  },
+  {
+    "name": "Butter Building - Boss (Mr. Shine and Mr. Bright)",
+    "region": "Butter Building",
+    "category": [
+      "Boss Clear"
+    ],
+    "requires": "|Star Rod Piece:3|"
+  },
+  {
+    "name": "Grape Garden 1 - Clear",
+    "region": "Grape Garden",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Grape Garden 1 - Big Switch",
+    "region": "Grape Garden",
+    "category": [
+      "Big Switch"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Grape Garden 2 - Clear",
+    "region": "Grape Garden",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Grape Garden 3 - Clear",
+    "region": "Grape Garden",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Grape Garden 3 - Big Switch",
+    "region": "Grape Garden",
+    "category": [
+      "Big Switch"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Grape Garden 4 - Clear",
+    "region": "Grape Garden",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Grape Garden 5 - Clear",
+    "region": "Grape Garden",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Grape Garden 6 - Clear",
+    "region": "Grape Garden",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Grape Garden 6 - Big Switch",
+    "region": "Grape Garden",
+    "category": [
+      "Big Switch"
+    ],
+    "requires": "|Light|"
+  },
+  {
+    "name": "Grape Garden - Arena",
+    "region": "Grape Garden",
+    "category": [
+      "Arena Clear"
+    ],
+    "requires": "|Arena (Grape Garden)|"
+  },
+  {
+    "name": "Grape Garden - Boss (Kracko)",
+    "region": "Grape Garden",
+    "category": [
+      "Boss Clear"
+    ],
+    "requires": "|Star Rod Piece:4|"
+  },
+  {
+    "name": "Yogurt Yard 1 - Clear",
+    "region": "Yogurt Yard",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Yogurt Yard 1 - Big Switch",
+    "region": "Yogurt Yard",
+    "category": [
+      "Big Switch"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Yogurt Yard 2 - Clear",
+    "region": "Yogurt Yard",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Yogurt Yard 3 - Clear",
+    "region": "Yogurt Yard",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Yogurt Yard 4 - Clear",
+    "region": "Yogurt Yard",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Yogurt Yard 4 - Big Switch",
+    "region": "Yogurt Yard",
+    "category": [
+      "Big Switch"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Yogurt Yard 5 - Clear",
+    "region": "Yogurt Yard",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Yogurt Yard 5 - Big Switch",
+    "region": "Yogurt Yard",
+    "category": [
+      "Big Switch"
+    ],
+    "requires": "|@Fuse Lighter| and |Hi-Jump|"
+  },
+  {
+    "name": "Yogurt Yard 6 - Clear",
+    "region": "Yogurt Yard",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Yogurt Yard 6 - Big Switch",
+    "region": "Yogurt Yard",
+    "category": [
+      "Big Switch"
+    ],
+    "requires": "|Hammer|"
+  },
+  {
+    "name": "Yogurt Yard - Arena",
+    "region": "Yogurt Yard",
+    "category": [
+      "Arena Clear"
+    ],
+    "requires": "|Arena (Yogurt Yard)|"
+  },
+  {
+    "name": "Yogurt Yard - Boss (Heavy Mole)",
+    "region": "Yogurt Yard",
+    "category": [
+      "Boss Clear"
+    ],
+    "requires": "|Star Rod Piece:5|"
+  },
+  {
+    "name": "Orange Ocean 1 - Clear",
+    "region": "Orange Ocean",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Orange Ocean 1 - Big Switch",
+    "region": "Orange Ocean",
+    "category": [
+      "Big Switch"
+    ],
+    "requires": "|Stone| or |Hammer|" 
+  },
+  {
+    "name": "Orange Ocean 2 - Clear",
+    "region": "Orange Ocean",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Orange Ocean 2 - Big Switch",
+    "region": "Orange Ocean",
+    "category": [
+      "Big Switch"
+    ],
+    "requires": "|@Peg Pounder|" 
+  },
+  {
+    "name": "Orange Ocean 3 - Clear",
+    "region": "Orange Ocean",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Orange Ocean 3 - Big Switch",
+    "region": "Orange Ocean",
+    "category": [
+      "Big Switch"
+    ],
+    "requires": "(|@Front Metal Breaker| or |Throw|) and |Laser|" 
+  },
+  {
+    "name": "Orange Ocean 4 - Clear",
+    "region": "Orange Ocean",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Orange Ocean 4 - Big Switch",
+    "region": "Orange Ocean",
+    "category": [
+      "Big Switch"
+    ],
+    "requires": "" 
+  },
+  {
+    "name": "Orange Ocean 5 - Clear",
+    "region": "Orange Ocean",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Orange Ocean 5 - Big Switch",
+    "region": "Orange Ocean",
+    "category": [
+      "Big Switch"
+    ],
+    "requires": "|@Fuse Lighter|" 
+  },
+  {
+    "name": "Orange Ocean 6 - Clear",
+    "region": "Orange Ocean",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Orange Ocean 6 - Big Switch",
+    "region": "Orange Ocean",
+    "category": [
+      "Big Switch"
+    ],
+    "requires": "|@Front Metal Breaker|" 
+  },
+  {
+    "name": "Orange Ocean - Arena",
+    "region": "Orange Ocean",
+    "category": [
+      "Arena Clear"
+    ],
+    "requires": "|Arena (Orange Ocean)|"
+  },
+  {
+    "name": "Orange Ocean - Boss (Meta Knight)",
+    "region": "Orange Ocean",
+    "category": [
+      "Boss Clear"
+    ],
+    "requires": "|Star Rod Piece:6|"
+  },
+  {
+    "name": "Rainbow Resort 1 - Clear",
+    "region": "Rainbow Resort",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Rainbow Resort 1 - Big Switch",
+    "region": "Rainbow Resort",
+    "category": [
+      "Big Switch"
+    ],
+    "requires": "|Hammer| or (|@Upwards Block Breaker| and |Burning|)"
+  },
+  {
+    "name": "Rainbow Resort 2 - Clear",
+    "region": "Rainbow Resort",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Rainbow Resort 3 - Clear",
+    "region": "Rainbow Resort",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Rainbow Resort 4 - Clear",
+    "region": "Rainbow Resort",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Rainbow Resort 5 - Clear",
+    "region": "Rainbow Resort",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Rainbow Resort 6 - Clear",
+    "region": "Rainbow Resort",
+    "category": [
+      "Stage Clear"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Rainbow Resort 6 - Big Switch",
+    "region": "Rainbow Resort",
+    "category": [
+      "Big Switch"
+    ],
+    "requires": ""
+  },
+  {
+    "name": "Defeat Nightmare",
+    "region": "Rainbow Resort",
+    "victory": true,
+    "category": [
+      "Boss Clear"
+    ],
+    "requires": "|Star Rod Piece:7|"
+  }
+]
